@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dream Homes Real Estate</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4, #fbc2eb, #a6c1ee);
+      color: #333;
+    }
+
+    header {
+      background: rgba(0,0,0,0.8);
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      letter-spacing: 2px;
+    }
+
+    nav {
+      margin-top: 10px;
+    }
+
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffeb3b;
+    }
+
+    section {
+      padding: 40px;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #ee0979;
+    }
+
+    /* Search Filters */
+    .filters {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      margin-bottom: 30px;
+    }
+
+    .filters select, .filters input, .filters button {
+      padding: 10px;
+      border: none;
+      border-radius: 5px;
+      font-size: 1rem;
+    }
+
+    .filters button {
+      background: linear-gradient(90deg, #ff6a00, #ee0979);
+      color: #fff;
+      cursor: pointer;
+      font-weight: bold;
+      transition: opacity 0.3s;
+    }
+
+    .filters button:hover {
+      opacity: 0.8;
+    }
+
+    /* Property Listings */
+    .properties {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .property {
+      background: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+
+    .property:hover {
+      transform: scale(1.05);
+    }
+
+    .property img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .property h3 {
+      padding: 15px;
+      background: linear-gradient(90deg, #ff6a00, #ee0979);
+      color: #fff;
+    }
+
+    .property p {
+      padding: 0 15px 15px;
+    }
+
+    /* Inquiry Form */
+    .inquiry {
+      background: rgba(255,255,255,0.9);
+      padding: 40px;
+      border-radius: 10px;
+      max-width: 600px;
+      margin: auto;
+    }
+
+    .inquiry h2 {
+      color: #ff6a00;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      margin-top: 20px;
+    }
+
+    input, textarea, button {
+      padding: 12px;
+      border: none;
+      border-radius: 5px;
+      font-size: 1rem;
+    }
+
+    input, textarea {
+      background: #f1f1f1;
+    }
+
+    button {
+      background: linear-gradient(90deg, #ff6a00, #ee0979);
+      color: #fff;
+      cursor: pointer;
+      font-weight: bold;
+      transition: opacity 0.3s;
+    }
+
+    button:hover {
+      opacity: 0.8;
+    }
+
+    footer {
+      background: rgba(0,0,0,0.8);
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Dream Homes Real Estate</h1>
+    <nav>
+      <a href="#filters">Search</a>
+      <a href="#properties">Listings</a>
+      <a href="#inquiry">Inquiry</a>
+    </nav>
+  </header>
+
+  <section id="filters">
+    <h2>Find Your Property</h2>
+    <div class="filters">
+      <select>
+        <option>Location</option>
+        <option>New York</option>
+        <option>Los Angeles</option>
+        <option>Chicago</option>
+      </select>
+      <select>
+        <option>Property Type</option>
+        <option>Apartment</option>
+        <option>House</option>
+        <option>Villa</option>
+      </select>
+      <input type="number" placeholder="Max Price ($)">
+      <button>Search</button>
+    </div>
+  </section>
+
+  <section id="properties">
+    <h2>Featured Listings</h2>
+    <div class="properties">
+      <div class="property">
+        <img src="https://picsum.photos/400/200?random=10" alt="Property">
+        <h3>Luxury Apartment</h3>
+        <p>Location: New York<br>Price: $500,000</p>
+      </div>
+      <div class="property">
+        <img src="https://picsum.photos/400/200?random=11" alt="Property">
+        <h3>Modern House</h3>
+        <p>Location: Los Angeles<br>Price: $750,000</p>
+      </div>
+      <div class="property">
+        <img src="https://picsum.photos/400/200?random=12" alt="Property">
+        <h3>Beachside Villa</h3>
+        <p>Location: Miami<br>Price: $1,200,000</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="inquiry" class="inquiry">
+    <h2>Send an Inquiry</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <input type="text" placeholder="Property of Interest">
+      <textarea rows="4" placeholder="Your Message"></textarea>
+      <button type="submit">Submit Inquiry</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Dream Homes Real Estate | Designed with ❤️</p>
+  </footer>
+
+</body>
+</html>
